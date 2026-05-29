@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Categoria do Nadador</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Classificação de Nadador</h1>
+
+        <form action="/classificar" method="POST">
+
+            <label>Digite a idade:</label>
+
+            <input type="number" name="idade" required>
+
+            <button type="submit">Classificar</button>
+
+        </form>
+
+        <% if(categoria !== null) { %>
+
+            <div class="resultado">
+
+                <h2>Resultado</h2>
+
+                <p><strong>Idade:</strong> <%= idade %> anos</p>
+
+                <p><strong>Categoria:</strong> <%= categoria %></p>
+
+            </div>
+
+        <% } %>
+
+    </div>
+
+</body>
+</html>
